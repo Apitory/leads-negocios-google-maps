@@ -50,7 +50,7 @@ Pay per result: **$0.004 per place** extracted, and **$0.10 per lead** — charg
 
 **[Google Maps Lead Extractor for Spain — Apify Store](https://apify.com/apitory/leads-negocios-google-maps)**
 
-Support: apitoryhq@gmail.com.
+Support: support@apitory.com.
 
 ---
 
